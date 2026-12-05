@@ -58,4 +58,7 @@ class Developer:
 <a href="https://app.daily.dev/lucasleria" target="_blank"><img src="https://img.shields.io/badge/Daily.dev-8A2BE2" target="_blank"></a> 
 <a href="https://dev.to/lucas_leria" target="_blank"><img src="https://img.shields.io/badge/Dev.to-8A2BE2"  target="_blank"></a> 
 
+## Support my work
+<a href="https://buymeacoffee.com/lucasleria" target="_blank"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=plastic&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee"></a>
+
 </div>
